@@ -1,0 +1,10 @@
+{
+  "assetsPrefix": "landing-pages/gender_2026",
+  "blocks": [
+    "welcome",
+    "text",
+    "cards-desktop",
+    "hotels",
+    "contacts"
+  ]
+}

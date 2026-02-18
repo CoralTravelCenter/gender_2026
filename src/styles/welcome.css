@@ -1,0 +1,7 @@
+section.coral {
+    padding-block: calc(64px / 2);
+}
+
+section.coral p {
+    font-size: 16px;
+}
